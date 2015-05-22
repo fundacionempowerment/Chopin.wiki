@@ -1,6 +1,4 @@
-# Setup a development environment
-
-This document contains steps to setup a development environment in a Ubuntu box
+_This document contains steps to setup a development environment in a Ubuntu box_
 
 * Create an personal account in [GitHub](https://github.com)
 
